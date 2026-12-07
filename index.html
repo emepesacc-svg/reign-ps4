@@ -225,6 +225,31 @@
 <div class="arcade-grid"><article class="reign-panel"><div class="panel-title-row"><div><span class="kicker">FRIENDS</span><h3>أصدقائي</h3></div><span class="arcade-icon">☺</span></div><form id="coopFriendForm" class="arcade-form-row"><label for="coopFriend">اسم صديق<input id="coopFriend" type="text" maxlength="24"></label><div class="backup-actions"><button class="btn btn-primary" type="submit">إضافة</button></div></form><ul id="coopFriends" class="chip-list"></ul><ul id="coopStats" class="legend-list"></ul></article><article class="reign-panel"><div class="panel-title-row"><div><span class="kicker">PLAN A SESSION</span><h3>خطة جلسة</h3></div><span class="arcade-icon">◷</span></div><form id="coopPlanForm" class="arcade-form"><label for="coopGame">اللعبة<select id="coopGame"></select></label><div class="arcade-form-row"><label for="coopDate">التاريخ<input id="coopDate" type="date" required></label><label for="coopTime">الوقت<input id="coopTime" type="time"></label></div><div id="coopPick" class="coop-pick"></div><label for="coopNote">ملاحظة<input id="coopNote" type="text" maxlength="80"></label><div class="backup-actions"><button class="btn btn-primary" id="coopAdd" type="submit">إضافة الخطة</button></div></form></article></div><div class="reign-panel"><h3>خطط الجلسات</h3><ul id="coopPlans" class="coop-list"></ul></div>
 </section>
 
+<section class="reign-arcade-section" id="studios">
+ <div class="section-head"><div><div class="kicker">STUDIOS & PUBLISHERS</div><h2>المطوّرون <em>والاستوديوهات</em></h2><p>اختر استوديو لترى كل ألعابه في المكتبة بترتيب الإصدار. النبذ مكتوبة من معرفة عامة.</p></div></div>
+<div class="studio-layout"><div class="reign-panel"><label for="studioQ">ابحث عن استوديو<input id="studioQ" type="search" placeholder="Naughty Dog، Capcom…"></label><p class="micro-note"><b id="studioCount">0</b> استوديو</p><ul id="studioList" class="studio-list"></ul></div><div class="reign-panel" id="studioDetail"></div></div>
+</section>
+
+<section class="reign-arcade-section" id="curated">
+ <div class="section-head"><div><div class="kicker">CURATED LISTS</div><h2>قوائم <em>منسّقة</em></h2><p>اختيارات تحريرية وقوائم مبنية على معلومات الألعاب. ليست ترتيبًا رسميًا ولا تقييمًا من جهة خارجية.</p></div></div>
+<div id="curatedBox" class="franchise-list"></div>
+</section>
+
+<section class="reign-arcade-section" id="timeline">
+ <div class="section-head"><div><div class="kicker">TIMELINE</div><h2>الخط <em>الزمني</em></h2><p>كل ألعاب المكتبة موزعة على سنوات الإصدار مع فلترة بالنوع.</p></div></div>
+<div class="reign-panel"><div class="tl-bar"><div id="tlCats" class="chip-wrap"></div><button type="button" class="btn btn-outline" id="tlDir">من الأقدم ↓</button></div><div id="timelineBox" class="tl-box"></div></div>
+</section>
+
+<section class="reign-arcade-section" id="compare">
+ <div class="section-head"><div><div class="kicker">COMPARE UP TO 4</div><h2>مقارنة <em>حتى 4 ألعاب</em></h2><p>اختر من لعبتين إلى أربع ألعاب لمقارنة المدة والمنظور والصعوبة والوسوم. أفضل (أقصر) مدة للقصة تُظلَّل.</p></div></div>
+<div class="reign-panel"><div id="cmpSelects" class="arcade-form-row cmp-selects"></div><div id="cmpTable"></div></div>
+</section>
+
+<section class="reign-arcade-section" id="glossary">
+ <div class="section-head"><div><div class="kicker">GLOSSARY</div><h2>قاموس <em>المصطلحات</em></h2><p>ما معنى Soulslike وMetroidvania وRoguelike؟ تعريفات مختصرة مع أمثلة من مكتبتك.</p></div></div>
+<div class="reign-panel"><label for="glossQ">ابحث عن مصطلح<input id="glossQ" type="search" placeholder="Roguelike…"></label></div><div id="glossaryBox" class="franchise-list"></div>
+</section>
+
 <section class="guides-section" id="guides">
  <div class="section-head"><div><div class="kicker">PLAYER KNOWLEDGE</div><h2>دليل اللاعب <em>الذكي</em></h2><p>معلومات أساسية قبل التعديل أو تثبيت محتوى على جهازك.</p></div></div>
  <div class="guide-layout">
@@ -327,6 +352,8 @@
 <script src="reign-essentials.js"></script>
 <script src="reign-power.js"></script>
 <script src="reign-more.js"></script>
+<script src="reign-info-data.js"></script>
+<script src="reign-info.js"></script>
 <script src="reign-hubs.js"></script>
 <script type="module" src="./cloud-auth.js"></script>
 <script>if("serviceWorker" in navigator && location.protocol.startsWith("http")){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));}</script>

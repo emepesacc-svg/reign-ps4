@@ -817,3 +817,29 @@ html.hc :is(.reign-panel,.game-card,.hub-tabs button,.adv-filters,input,select,t
 html.hc body main :is(.kicker,.section-head h2 em){color:#FFD166!important}
 #printArea{display:none}
 @media print{body>*:not(#printArea){display:none!important}#printArea{display:block!important;color:#000;background:#fff;padding:24px;font-family:Cairo,Arial,sans-serif;direction:rtl}#printArea h1{font-size:24px;margin:0 0 6px}#printArea ol{padding-inline-start:24px}#printArea li{padding:5px 0;border-bottom:1px solid #ccc}#printArea span{color:#444;font-size:13px}html,body{background:#fff!important;filter:none!important}}
+
+/* ===== V25: game information ===== */
+.modal-info{margin:14px 0;padding:14px;border:1px solid rgba(122,162,255,.25);border-radius:14px;background:#0F1530}
+.modal-info h3{margin:0 0 10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.info-src{font-style:normal;font-size:11px;padding:2px 10px;border-radius:99px;font-weight:700}.info-src.known{background:#1F3A2F;color:#7DE0B0}.info-src.auto{background:#3A2F1F;color:#FFD166}
+.info-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.info-chip{padding:8px 10px;border-radius:10px;background:#121833;border:1px solid rgba(122,162,255,.18)}.info-chip small{display:block;color:#A5AEDB;font-size:11px}.info-chip b{font-size:13px;color:#EEF1FF}
+.info-tags,.chip-wrap{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.info-tags button,.chip-wrap button,.info-sim button,.link-btn{background:#1A2147;border:1px solid rgba(122,162,255,.3);color:#C9D4F4;border-radius:99px;padding:5px 12px;cursor:pointer;font:600 12px Cairo,sans-serif}
+.info-tags button:hover,.chip-wrap button:hover,.info-sim button:hover,.link-btn:hover{border-color:#7AA2FF;color:#fff}
+.chip-wrap button.on{background:#7AA2FF;color:#0A0E1F;border-color:#7AA2FF}.chip-wrap button small{opacity:.7}
+.info-start,.info-studio{margin:8px 0;color:#C9D4F4;font-size:14px}.info-sim div{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.fr-start{margin:10px 0 0;color:#C9D4F4;font-size:13px;background:#0D1230;border-radius:10px;padding:8px 12px}
+.info-filters{border-top:1px solid rgba(122,162,255,.2);padding:10px 0}
+.studio-layout{display:grid;grid-template-columns:minmax(240px,1fr) 2fr;gap:16px}
+.studio-list{list-style:none;margin:8px 0 0;padding:0;max-height:60vh;overflow:auto;display:grid;gap:4px}
+.studio-list button{width:100%;display:flex;justify-content:space-between;gap:8px;background:#0D1230;border:1px solid rgba(122,162,255,.18);color:#EEF1FF;border-radius:10px;padding:8px 12px;cursor:pointer;text-align:start}.studio-list button.on,.studio-list button:hover{border-color:#7AA2FF;background:#1A2147}
+.studio-list small{color:#FF8A65;font-weight:700}
+.timeline-list{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}.timeline-list li{display:flex;gap:12px;align-items:center;padding:6px 10px;border-radius:10px;background:#0D1230}.timeline-list li>span{color:#FF8A65;font-weight:800;min-width:44px}.timeline-list button{background:none;border:0;color:#EEF1FF;font:700 14px Cairo,sans-serif;cursor:pointer;text-align:start;flex:1}.timeline-list small{color:#A5AEDB}
+.tl-bar{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}.tl-box details{border-top:1px solid rgba(122,162,255,.18);padding:6px 0}.tl-box summary{cursor:pointer;padding:8px 0;font-size:16px}.tl-box summary small{color:#A5AEDB;margin-inline-start:8px}
+.cmp-selects{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}.cmp-wrap{overflow-x:auto;margin-top:14px}
+.cmp-table{border-collapse:collapse;width:100%;min-width:620px}.cmp-table th,.cmp-table td{padding:9px 12px;border-bottom:1px solid rgba(122,162,255,.18);text-align:start;font-size:14px;color:#C9D4F4}
+.cmp-table thead th button{background:none;border:0;color:#EEF1FF;font:800 14px Cairo,sans-serif;cursor:pointer}.cmp-table tbody th{color:#A5AEDB;font-weight:600;white-space:nowrap}.cmp-table td.best{color:#5ED6B2;font-weight:800}
+.gloss h3{margin:0 0 6px}.gloss p{margin:0 0 8px}.gloss .chip-list{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0}
+@media(max-width:760px){.studio-layout{grid-template-columns:1fr}}
+html.hc .info-chip{border-color:#fff}

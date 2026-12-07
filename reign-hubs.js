@@ -3,9 +3,9 @@
   'use strict';
   const $ = s => document.querySelector(s);
   const HUBS = [
-    { id: 'library', label: 'المكتبة', icon: '▦', tabs: [['games', 'الألعاب'], ['discover', 'اكتشف'], ['collections', 'مجموعات'], ['favorites', 'المفضلة'], ['franchises', 'السلاسل'], ['faceoff', 'Face-Off'], ['wishlist', 'أمنياتي'], ['upcoming', 'قادم قريبًا']] },
+    { id: 'library', label: 'المكتبة', icon: '▦', tabs: [['games', 'الألعاب'], ['discover', 'اكتشف'], ['collections', 'مجموعات'], ['favorites', 'المفضلة'], ['franchises', 'السلاسل'], ['studios', 'الاستوديوهات'], ['curated', 'قوائم منسّقة'], ['timeline', 'الخط الزمني'], ['compare', 'مقارنة'], ['faceoff', 'Face-Off'], ['wishlist', 'أمنياتي'], ['upcoming', 'قادم قريبًا']] },
     { id: 'player', label: 'لاعبي', icon: '♙', tabs: [['reignId', 'ملفي'], ['dashboard', 'لوحتي'], ['ultra', 'ULTRA'], ['playroom', 'PLAYROOM'], ['essentials', 'الإنجاز'], ['myratings', 'تقييماتي'], ['mylists', 'قوائمي'], ['notebook', 'دفتري'], ['coop', 'مع الأصدقاء'], ['export', 'تصدير وطباعة']] },
-    { id: 'guides', label: 'الأدلة', icon: '✦', tabs: [['trophies', 'التروفيات'], ['mytrophies', 'قوائم تروفيات'], ['reignPlayerTools', 'أدوات اللاعب'], ['worldGuides', 'مركز المساعدة'], ['guides', 'دليل المبتدئ'], ['playtime', 'حاسبة الوقت'], ['faq', 'أسئلة شائعة']] }
+    { id: 'guides', label: 'الأدلة', icon: '✦', tabs: [['trophies', 'التروفيات'], ['mytrophies', 'قوائم تروفيات'], ['reignPlayerTools', 'أدوات اللاعب'], ['worldGuides', 'مركز المساعدة'], ['guides', 'دليل المبتدئ'], ['playtime', 'حاسبة الوقت'], ['glossary', 'قاموس'], ['faq', 'أسئلة شائعة']] }
   ];
   const main = $('main'); if (!main) return;
   const tabHub = {}, tabLabel = {}, last = {};
